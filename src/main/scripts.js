@@ -23,6 +23,7 @@ function submitEmployee() {
 
 // TODO: Refactor the function below to take in any amount of numbers and render the sum on the page.
 function sum(...numbers  ) {
+    let sumNumbers = 0;
     for (let i = 0; i < numbers.length; i++) {
         sumNumbers += numbers[i];
     }
